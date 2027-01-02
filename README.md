@@ -1,4 +1,4 @@
-## Hi there, I'm Anh LD (`_ida` / `ida604`) 👋
+## Hi there, I'm Anh LD (`_ida` / `Luong Duc Anh`) 👋
 
 ICT Technical Support | PC Hardware & Creator Tools
 
